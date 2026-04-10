@@ -1,0 +1,127 @@
+    *{
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+    }
+
+    .text-light-grey{
+        color: #cccccc;
+    }
+    .bg-yellow{
+        background-color: #deef0b;
+    }
+   
+    body{
+        background-color: #191919 !important;
+        color: white !important;
+    }
+
+    .main-head{
+        font-family: 'Teko', sans-serif;
+        font-size: 50px;
+    }
+
+    .fa-dumbbell{
+        font-size: 41px;
+        width: 85px;
+        height: 85px;
+        border-radius: 100%;
+        background-color: #262626;
+        color: #deef0b;
+        padding-top: 20px;
+    }
+
+    .para{
+        line-height: 26px;
+    }
+
+
+    .b1:hover{
+        background-color: red !important;
+        color: white !important;
+    } 
+    .i1{
+        transition: transform .3s ease-in-out;
+    }
+    .i1:hover{
+        transform: scale(0.9);
+    }
+    .head{
+        font-family: 'Teko', sans-serif;
+        font-size: 26px;
+    }
+
+    #training p{
+        font-size: 14px;
+        line-height: 26px;
+        font-family: 'Open Sans', sans-serif;
+    }
+
+    .pricing-card{
+        background-color: #191919 !important;
+    }
+
+    .pricing-text{
+        font-size: 14px ;
+        font-family: 'Open Sans', sans-serif;
+    }
+
+    .pricing-title{
+        font-family: 'Teko', sans-serif;
+        font-size: 26px;
+    }
+
+    .dollar{
+        font-size: 30px;
+    }
+
+    .dollar span{
+        font-size: 70px;
+        font-family: 'Teko', sans-serif;
+    }
+
+    .plan{
+        font-family: 'Open Sans', sans-serif;
+        font-size: 15px;
+    }
+
+    .btn{
+        background-color: #deef0b;
+    }
+
+
+    .accordion {
+        background-color: #eee;
+        color: #444;
+        cursor: pointer;
+        padding: 18px;
+        width: 100%;
+        text-align: left;
+        border: none;
+        outline: none;
+        transition: 0.4s;
+      }
+      .accordion:hover {
+        background-color: #ccc;
+      }
+
+      .panel {
+        padding: 0 18px;
+        background-color: white;
+        display: none;
+        overflow: hidden;
+      }
+
+@media only screen and (min-width: 768px) {
+    #training .para{
+        padding: 0px 80px;
+    }
+
+    #program .para{
+        padding: 0px 64px;
+    }
+
+    #pricing .para{
+        padding: 0px 110px;
+    }
+}

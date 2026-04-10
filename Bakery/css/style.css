@@ -1,0 +1,99 @@
+#nav1 .link1:hover{
+    color: rgb(226, 87, 151);
+}
+#playfair-f{
+    font-family: "Playfair Display', serif";
+}
+#Lora-f{
+    font-family: "Lora', serif";
+}
+#Opensans-f{
+    font-family: "Open Sans', sans-serif";
+}
+.lavendor{
+    color: #753375;
+}
+.color-2{
+    color: #3E606B;
+}
+#Featured{
+    background-color: rgb(235, 235, 235);
+}
+.btn-change8{
+    background: white;
+    border: 1px solid rgb(226, 87, 151);
+    color:rgb(226, 87, 151);
+}
+.btn-change8:hover{
+    color:#fff;
+    box-shadow:250px 0 0 rgb(226, 87, 151) inset;
+}
+#bg-img{
+    background:linear-gradient(rgba(0, 0, 0, 0.4),rgba(10, 10, 10, 0.4)),url(../images/pexels-klaus-nielsen-6287283.jpg)no-repeat;
+    background-size: 100% 100%;
+}
+.font-s{
+    font-size: 60px;
+}
+.orange{
+    color: rgb(238, 82, 26);
+}
+#menu #bg-1{
+    background:linear-gradient(rgba(255,255,255,0.4),rgba(255,255,255,0.4)),url(../images/menu-left.png) no-repeat;
+
+}
+#menu #bg-2{
+    background:linear-gradient(rgba(255,255,255,0.4),rgba(255,255,255,0.4)),url(../images/menu-right.png) no-repeat;
+
+}
+#Client-Says{
+    height: 491px;
+    background-color: rgb(96, 190, 228);
+}
+.pink{
+    color: rgb(224, 140, 182);
+}
+#footer{
+    background-color: #303339;
+}
+#facebook:hover{
+    color: royalblue;
+    background: transparent;
+}
+#twitter:hover{
+    color: #5DA9DD;
+    background: transparent;
+}#linkedin:hover{
+    color: #0077B5;
+    background: transparent;
+}
+#pinterest:hover{
+    color: #C62026;
+    background: transparent;
+}
+.card img:hover{
+    transform: scale(1.2, 1.2);
+    transition: 1s;
+    opacity: 0.8;
+}
+.hov img:hover{
+    transform: scale(1.2, 1.2);
+    transition: 1s;
+    opacity: 0.8;
+}
+@media only screen and (min-width:768px){
+
+
+}
+@media only screen and (min-width:1024px){
+    #bg-img{
+        height: 506px;
+    }
+
+}
+@media only screen and (min-width:1220px){
+#nav1{
+    width: 80%;
+    margin: 0px auto;
+}
+}  

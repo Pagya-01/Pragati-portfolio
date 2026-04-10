@@ -1,0 +1,171 @@
+/* .i {
+    background-image: url("Images/contact_hero.jpg");
+    padding: 130px 10px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.i2{
+    background-image: url("Images/footer_background.jpg");
+    padding: 100px 10px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+} */
+
+#photo1 {
+    overflow: hidden;
+}
+
+#photo1 img {
+    transition: transform .3s ease-in;
+}
+
+#photo1:hover img {
+    transform: scale(1.1);
+}
+
+#photo2 {
+    overflow: hidden;
+}
+
+#photo2 img {
+    transition: transform .3s ease-in;
+}
+
+#photo2:hover img {
+    transform: scale(1.1);
+}
+
+#photo3 {
+    overflow: hidden;
+}
+
+#photo3 img {
+    transition: transform .3s ease-in;
+}
+
+#photo3:hover img {
+    transform: scale(1.1);
+}
+
+#photo4 {
+    overflow: hidden;
+}
+
+#photo4 img {
+    transition: transform .3s ease-in;
+}
+
+#photo4:hover img {
+    transform: scale(1.1);
+}
+
+#photo5 {
+    overflow: hidden;
+}
+
+#photo5 img {
+    transition: transform .3s ease-in;
+}
+
+#photo5:hover img {
+    transform: scale(1.1);
+}
+
+
+#photo6 {
+    overflow: hidden;
+}
+
+#photo6 img {
+    transition: transform .3s ease-in;
+}
+
+#photo6:hover img {
+    transform: scale(1.1);
+}
+
+#photo7 {
+    overflow: hidden;
+}
+
+#photo7 img {
+    transition: transform .3s ease-in;
+}
+
+#photo7:hover img {
+    transform: scale(1.1);
+}
+
+#photo8 {
+    overflow: hidden;
+}
+
+#photo8 img {
+    transition: transform .3s ease-in;
+}
+
+#photo8:hover img {
+    transform: scale(1.1);
+}
+
+#photo9 {
+    overflow: hidden;
+}
+
+#photo9 img {
+    transition: transform .3s ease-in;
+}
+
+#photo9:hover img {
+    transform: scale(1.1);
+}
+
+#photo10 {
+    overflow: hidden;
+}
+
+#photo10 img {
+    transition: transform .3s ease-in;
+}
+
+#photo10:hover img {
+    transform: scale(1.1);
+}
+
+#photo11 {
+    overflow: hidden;
+}
+
+#photo11 img {
+    transition: transform .3s ease-in;
+}
+
+#photo11:hover img {
+    transform: scale(1.1);
+}
+
+#photo12 {
+    overflow: hidden;
+}
+
+#photo12 img {
+    transition: transform .3s ease-in;
+}
+
+#photo12:hover img {
+    transform: scale(1.1);
+}
+
+
+#photo13 {
+    overflow: hidden;
+}
+
+#photo13 img {
+    transition: transform .3s ease-in;
+}
+
+#photo13:hover img {
+    transform: scale(1.1);
+}

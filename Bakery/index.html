@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="refresh" content="300">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous"/>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <title>Cake-Bakery</title>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row" id="navbar">
+            <div class="col fixed-top mt-md-2 mt-lg-3 px-sm-2 px-md-2" id="nav1" data-aos="fade-up">
+                <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                    <div class="container">
+                        <a class="navbar-brand" href="#"><img src="images/logo.png" alt="Image Not Found"></a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                                <li class="nav-item px-2">
+                                    <a class="nav-link active link1" aria-current="page" href="#">Home</a>
+                                </li>
+                                <li class="nav-item px-2">
+                                    <a class="nav-link link1" href="#welcome">Our Cakes</a>
+                                </li>
+                                <li class="nav-item px-2">
+                                    <a class="nav-link link1" href="#">Menu</a>
+                                </li>
+                                <li class="nav-item dropdown px-2">
+                                    <a class="nav-link dropdown-toggle link1" href="#" id="navbarDropdown" role="button"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        About Us
+                                    </a>
+                                    <ul class="dropdown-menu px-2" aria-labelledby="navbarDropdown">
+                                        <li><a class="dropdown-item link1" href="#">About Us</a></li>
+                                        <li><a class="dropdown-item link1" href="#">Our Chefs</a></li>
+                                        <li><a class="dropdown-item link1" href="#">Testimonial</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item dropdown px-2">
+                                    <a class="nav-link dropdown-toggle link1" href="#" id="navbarDropdown" role="button"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Pages
+                                    </a>
+                                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                        <li><a class="dropdown-item link1" href="#">Services</a></li>
+                                        <li><a class="dropdown-item link1" href="#">Gallery</a></li>
+                                        <li><a class="dropdown-item link1" href="#">FAQ</a></li>
+                                        <li><a class="dropdown-item link1" href="#">What we make</a></li>
+                                        <li><a class="dropdown-item link1" href="#">Special Recipe</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item px-2">
+                                    <a class="nav-link link1" href="#Latest-Blog">Blog</a>
+                                </li>
+                                <li class="nav-item dropdown px-2">
+                                    <a class="nav-link dropdown-toggle link1" href="#" id="navbarDropdown" role="button"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Shop
+                                    </a>
+                                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                        <li><a class="dropdown-item link1" href="#">Main Shops</a></li>
+                                        <li><a class="dropdown-item link1" href="#">Product Details</a></li>
+                                        <li><a class="dropdown-item link1" href="#">Cart Page</a></li>
+                                        <li><a class="dropdown-item link1" href="#">Checkout Page</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item px-2">
+                                    <a class="nav-link link1" href="#footer">Contact Us</a>
+                                </li>
+                                <li class="nav-item px-2">
+                                    <a class="nav-link link1" href="#"><i class="fas fa-search"></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div><!--end of header-->
+        <div class="row" id="hero-section">
+            <div class="col p-0">
+                <div id="carouselExamplefade" class="carousel slide carousel-fade p-0" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExamplefade" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExamplefade" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExamplefade" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active ">
+                            <img src="images/slider-9.jpg" style="width: 100%;" class="d-block w-100"
+                                alt="Image Not Found">
+                            <div class="carousel-caption d-none d-md-block col-5 position-absolute top-50 start-50">
+                                <h5 class="fs-1 fw-bold lavendor d-md-none d-lg-block d-md-none d-xl-block"
+                                    id="playfair-f" data-aos="fade-down" data-aos-duration="3000">Quality Cake ... <br>
+                                    with sweet, eggs & breads</h5>
+                                <p class="fs-5 fst-italic fw-light text-dark d-md-none d-xl-block" id="playfair-f"
+                                    data-aos="fade-up" data-aos-duration="3000"> Nemo enim ipsam voluptatem quia
+                                    voluptas sit aspernatur aut odit aut fugit quia consequuntur magni dolores eos qui
+                                    ratione</p>
+                                <button type="button" class="btn btn-change8 text-dark border-secondary"
+                                    data-aos="fade-up" data-aos-duration="3000">PURCHASE NOW</button>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/slider-10.jpg" style="width: 100%;" class="d-block w-100"
+                                alt="Image Not Found">
+                            <div class="carousel-caption d-none d-md-block col-5 position-absolute top-50 start-50">
+                                <h5 class="fs-1 fw-bold lavendor d-md-none d-lg-block d-xl-block" id="playfair-f"
+                                    data-aos="fade-down" data-aos-duration="3000">Cake Bakery ... <br> make delicious
+                                    products</h5>
+                                <p class="fs-5 fst-italic fw-light text-dark d-md-none d-xl-block" id="playfair-f"
+                                    data-aos="fade-up" data-aos-duration="3000">Nemo enim ipsam voluptatem quia voluptas
+                                    sit aspernatur aut odit aut fugit quia consequuntur magni dolores eos qui ratione
+                                </p>
+                                <button type="button" class="btn btn-outline-light  glow-on-hover" data-aos="fade-up"
+                                    data-aos-duration="3000">PURCHASE NOW</button>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/slider-11.jpg" style="width: 100%;" class="d-block w-100"
+                                alt="Image Not Found">
+                            <div class="carousel-caption d-none d-md-block col-5 position-absolute top-50 start-50">
+                                <h5 class="fs-1 fw-bold lavendor d-md-none d-lg-block d-xl-block" id="playfair-f"
+                                    data-aos="fade-down" data-aos-duration="3000">Cake theme ... <br> made with care and
+                                    love</h5>
+                                <p class="fs-5 fst-italic fw-light text-dark d-md-none d-xl-block" id="playfair-f"
+                                    data-aos="fade-up" data-aos-duration="3000">Nemo enim ipsam voluptatem quia voluptas
+                                    sit aspernatur aut odit aut fugit quia consequuntur magni dolores eos qui ratione
+                                </p>
+                                <button type="button" class="btn btn-outline-light  glow-on-hover" data-aos="fade-up"
+                                    data-aos-duration="3000">PURCHASE NOW</button>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExamplefade"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExamplefade"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div><!--end of hero-section-->
+        <div class="row mt-5 align-items-md-center justify-content-center row-cols-1 row-cols-md-2 pb-5" id="welcome">
+            <div class="col-md-6 col-lg-5" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                <div class="card border-0">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold fs-1 color-2 pb-3" id="playfair-f">Welcome to our Bakery ___</h5>
+                        <p class="card-text fw-normal fs-4 pb-3" id="Lora-f">Ut enim ad minima veniam, quis nostrum
+                            exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur
+                            uis autem vel eum.</p>
+                        <p class="card-text text-muted fs-5 pb-3" id="Opensans-f">Nor again is there anyone who loves or
+                            pursues or desires to obtain pain of itself, because it is pain, but because occasionally
+                            circumstances occur in which toil and pain can procure him some great pleasure. To take a
+                            trivial example, which of us ever undertakes laborious physical exercise.</p>
+                        <a href="#" class="btn btn-change8 fs-6">Know more about us</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 hov">
+                <img src="images/pexels-shvets-production-7525162.jpg" style="width: 100%;" class="rounded"
+                    alt="Image Not Found">
+            </div>
+        </div><!--end of welcome-->
+
+        <div class="row text-white" id="bg-img">
+            <div class="col-sm-6 col-lg-6 mx-auto pt-md-5">
+                <div class="card bg-transparent border-0 text-center">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold font-s" id="playfair-f">Real Taste</h5>
+                        <p class="card-text fs-4" id="Lora-f">A light, sour wheat dough with roasted walnuts and freshly
+                            picked rosemary, thyme, poppy seeds, parsley and sage</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row ">
+                <div class="col-sm-8 col-md-5 col-lg-4 col-xl-2 mx-auto pb-md-5" data-aos="fade-left">
+                    <div class="d-flex">
+                        <div>
+                            <a href="#" class="btn btn-outline-light"><i class="fab fa-youtube-square fs-1"></i></a>
+                        </div>
+                        <div class="ms-3 fs-5" id="Opensans-f">
+                            Watch intro video about us
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><!--end of bg-img-->
+        <div class="row" id="menu">
+            <div class="col-sm-12 text-center pt-5 pb-5 " id="color-2">
+                <h5 class=" fw-bold fs-1 color-2 pb-2" id="playfair-f">Services We offer</h5>
+                <hr class="mx-auto" style="width: 19%;">
+            </div>
+            <div class="row justify-content-center gap-4 pt-4">
+                <div class="col-sm-12 col-md-5" id="bg-1">
+                    <div class="card bg-transparent border-0">
+                        <div class="card-body border-bottom border-secondary border-1">
+                            <h5 class="card-title fs-4 fw-bold" id="playfair-f">Double Chocolate Pie</h5>
+                            <p class="card-text d-flex justify-content-between fs-5 text-muted" id="Opensans-f">
+                                Chocolate puding, vanilla, fruite rasberry jam milk <span
+                                    class="orange fs-5">$8.99</span></p>
+                        </div>
+                    </div>
+                    <div class="card bg-transparent border-0">
+                        <div class="card-body border-bottom border-secondary border-1">
+                            <h5 class="card-title fs-4 fw-bold" id="playfair-f">Double Chocolate Pie</h5>
+                            <p class="card-text d-flex justify-content-between  fs-5 text-muted" id="Opensans-f">
+                                Chocolate puding, vanilla, fruite rasberry jam milk <span
+                                    class="orange fs-5">$8.99</span></p>
+                        </div>
+                    </div>
+                    <div class="card bg-transparent border-0">
+                        <div class="card-body border-bottom border-secondary border-1">
+                            <h5 class="card-title fs-4 fw-bold" id="playfair-f">Double Chocolate Pie</h5>
+                            <p class="card-text d-flex justify-content-between fs-5 text-muted" id="Opensans-f">
+                                Chocolate puding, vanilla, fruite rasberry jam milk <span
+                                    class="orange fs-5">$8.99</span></p>
+                        </div>
+                    </div>
+                    <div class="card bg-transparent border-0">
+                        <div class="card-body">
+                            <h5 class="card-title fs-4 fw-bold" id="playfair-f">Double Chocolate Pie</h5>
+                            <p class="card-text d-flex justify-content-between  fs-5 text-muted" id="Opensans-f">
+                                Chocolate puding, vanilla, fruite rasberry jam milk <span
+                                    class="orange fs-5">$8.99</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-5" id="bg-2">
+                    <div class="card bg-transparent border-0">
+                        <div class="card-body border-bottom border-secondary border-1">
+                            <h5 class="card-title fs-4 fw-bold" id="playfair-f">Double Chocolate Pie</h5>
+                            <p class="card-text d-flex justify-content-between fs-5 text-muted" id="Opensans-f">
+                                Chocolate puding, vanilla, fruite rasberry jam milk <span
+                                    class="orange fs-5">$8.99</span></p>
+                        </div>
+                    </div>
+                    <div class="card bg-transparent border-0">
+                        <div class="card-body border-bottom border-secondary border-1">
+                            <h5 class="card-title fs-4 fw-bold" id="playfair-f">Double Chocolate Pie</h5>
+                            <p class="card-text d-flex justify-content-between fs-5 text-muted" id="Opensans-f">
+                                Chocolate puding, vanilla, fruite rasberry jam milk <span
+                                    class="orange fs-5">$8.99</span></p>
+                        </div>
+                    </div>
+                    <div class="card bg-transparent border-0">
+                        <div class="card-body border-bottom border-secondary border-1">
+                            <h5 class="card-title fs-4 fw-bold" id="playfair-f">Double Chocolate Pie</h5>
+                            <p class="card-text d-flex justify-content-between fs-5 text-muted" id="Opensans-f">
+                                Chocolate puding, vanilla, fruite rasberry jam milk <span
+                                    class="orange fs-5">$8.99</span></p>
+                        </div>
+                    </div>
+                    <div class="card bg-transparent border-0">
+                        <div class="card-body">
+                            <h5 class="card-title fs-4 fw-bold" id="playfair-f">Double Chocolate Pie</h5>
+                            <p class="card-text d-flex justify-content-between fs-5 text-muted" id="Opensans-f">
+                                Chocolate puding, vanilla, fruite rasberry jam milk <span
+                                    class="orange fs-5">$8.99</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 pt-5 pb-5 text-center">
+                <a href="#" class="btn btn-change8 fs-6">View Full Menu</a>
+            </div>
+        </div><!--end of menu-->
+
+
+        <div class="row pb-4 pt-5" id="Latest-Blog">
+            <div class="col-12 text-center pt-5">
+                <h5 class=" fw-bold fs-1 color-2 pb-1" id="playfair-f">Latest Blog ____</h5>
+                <p class="fs-5 text-muted fw-normal fs-4 pb-4" id="Lora-f">an turn into your instructor your helper,
+                    your</p>
+            </div>
+            <div class="row justify-content-center pb-5 pt-5">
+                <div class="col-sm-12 col-md-5 order-md-3 order-lg-1 col-lg-3 pb-3  align-text-bottom">
+                    <div class="card bg-dark text-white">
+                        <img src="images/l-news-1.jpg" class="card-img" alt="Image Not Found">
+                        <div class="card-img-overlay ">
+                            <p class="card-text"><small class="text-white" id="Opensans-f">Oct 15, 2016</small></p>
+                            <h5 class="card-title">Nanotechnology immersion along the information</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-5 order-md-1 order-lg-2 col-lg-3 pb-3">
+                    <div class="card overflow-hidden">
+                        <img src="images/pexels-marcelo-verfe-16026792.jpg" class="card-img-top" alt="Image Not Found">
+                        <div class="card-body">
+                            <p class="card-text"><small class="text-muted" id="Opensans-f">Oct 15, 2016</small></p>
+                            <h5 class="card-title">Nanotechnology immersion along the information</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet, cons ectetur elit. Vestibulum nec odios
+                                Suspe ndisse cursus mal suada faci lisis. Lorem ipsum dolor sit ametion ....</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-5 order-md-2 order-lg-3 col-lg-3 pb-3">
+                    <div class="card overflow-hidden">
+                        <img src="images/pexels-roman-odintsov-4552112.jpg" class="card-img-top" alt="Image Not Found">
+                        <div class="card-body">
+                            <p class="card-text"><small class="text-muted" id="Opensans-f">Oct 15, 2016</small></p>
+                            <h5 class="card-title">Nanotechnology immersion along the information</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet, cons ectetur elit. Vestibulum nec odios
+                                Suspe ndisse cursus mal suada faci lisis. Lorem ipsum dolor sit ametion ....</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="mx-auto" style="width:73%;">
+            <div class="row pt-4 pb-4 justify-content-center">
+                <div class="col-sm-12 col-md-6 col-lg-5 col-xl-5">
+                    <h3>Join our Newsletter list to get all the latest offers, discounts and other benefits</h3>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-5 col-xl-5">
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Enter Your Email Address"
+                            aria-label="Recipient's username" aria-describedby="button-addon2">
+                        <button class="btn btn-change8 fs-6" type="button" id="button-addon2">Subscribe Now</button>
+                    </div>
+                </div>
+            </div>
+        </div><!--end of Latest-Blog-->
+        <div class="row pt-5 pb-3 justify-content-center row-cols-sm-1" id="footer">
+            <div class="col-md-4 col-lg-3 col-xl-2 mx-2 pb-5" data-aos="flip-right" data-aos-duration="2000">
+                <img src="images/footer-logo.png" alt="Image Not Found">
+                <p class=" text-secondary fw-light pt-3 pb-3">At vero eos et accusamus et iusto odio dignissimos ducimus
+                    qui bland itiis praesentium voluptatum deleniti atque corrupti.</p>
+                <button type="button" class="btn btn-outline-light border-secondary" id="facebook"><i
+                        class="fab fa-facebook-f"></i></button>
+                <button type="button" class="btn btn-outline-light border-secondary" id="twitter"><i
+                        class="fab fa-twitter"></i></button>
+                <button type="button" class="btn btn-outline-light border-secondary" id="linkedin"><i
+                        class="fab fa-linkedin-in"></i></button>
+                <button type="button" class="btn btn-outline-light border-secondary" id="pinterest"><i
+                        class="fab fa-pinterest"></i></button>
+            </div>
+            <div class="col-md-4 col-lg-3 col-xl-2 pb-5" data-aos="flip-right" data-aos-duration="2000">
+                <h5 class="text-white mt-4">Quick Links</h5>
+                <hr class="text-white " style="width: 8%;">
+                <ul class="list-unstyled pink fw-light ">
+                    <li class="pb-2"><a href="#" class="text-decoration-none pink">Your Account</a></li>
+                    <li class="pb-2"><a href="#" class="text-decoration-none pink">View Order</a></li>
+                    <li class="pb-2"><a href="#" class="text-decoration-none pink">Privacy Policy</a></li>
+                    <li class="pb-2"><a href="#" class="text-decoration-none pink">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 col-lg-2 pb-5" data-aos="flip-right" data-aos-duration="2000">
+                <h5 class="text-white mt-4">Work Timings</h5>
+                <hr class="text-white" style="width: 8%;">
+                <ul class="list-unstyled text-secondary fw-light">
+                    <li class="pb-2">Mon-Fri : 8am To 8pm </li>
+                    <li class="pb-2">Sat : 9am To 4pm</li>
+                    <li class="pb-2">Sun : Closed</li>
+                </ul>
+            </div>
+            <div class="col-md-4 col-lg-3 col-xl-2 pb-5" data-aos="flip-right" data-aos-duration="2000">
+                <h5 class="text-white mt-4">Contact Info</h5>
+                <hr class="text-white" style="width: 8%;">
+                <p class=" text-secondary fw-light">(1800)574 9687</p>
+                <p class=" text-secondary fw-light">Justshiop Store
+                    256, baker Street,, New Youk, 5245 cakebakery@contact.co.in</p>
+            </div>
+
+            <div class="col-sm-5 col-md-6 col-lg-5 justify-content-center pt-4 pb-3 text-center">
+                <h6 class="text-secondary">&copy; Copyright cakebakery. All right reserved. Designed by Pragati kamble</h6>
+            </div>
+            
+        </div><!--end of footer-->
+    </div><!--end of container-fluid-->
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"
+        integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init();
+    </script>
+
+
+</body>
+
+</html>
